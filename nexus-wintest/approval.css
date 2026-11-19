@@ -1,0 +1,36 @@
+:root {
+    color-scheme: light dark;
+    font-family: system-ui, sans-serif;
+}
+
+main {
+    max-width: 42rem;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+section {
+    border-top: 1px solid GrayText;
+    margin-block: 1.5rem;
+    padding-block: 1rem;
+}
+
+label, input, button {
+    display: block;
+    margin-block: .5rem;
+}
+
+button {
+    font: inherit;
+    padding: .5rem .75rem;
+}
+
+textarea {
+    box-sizing: border-box;
+    width: 100%;
+}
+
+pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}

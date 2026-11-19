@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; script-src 'self' 'sha256-+aQo9kZE4g/wYwbTz6PqUfWKT1X3SwWH/1IrqDP56EQ='; style-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Disposable Windows test approval</title>
+  <script type="importmap">{"integrity":{"./approval.mjs":"sha256-ONctVLQjo4HuebTDCZWaDRniqa3xQOub+c+TeczcTu0=","./page.mjs":"sha256-uo4r4YZW5fKxu9qAOZOxkpjklom0ERSsQQCWAa5SXs4="}}</script>
+  <link rel="stylesheet" href="approval.css" integrity="sha256-6NOKY2WD82cy4rQwJ+4ZhzGMKScJzBkG1D7hGWKplJs=">
+  <script type="module" src="page.mjs" integrity="sha256-uo4r4YZW5fKxu9qAOZOxkpjklom0ERSsQQCWAa5SXs4="></script>
+</head>
+<body>
+  <main>
+    <h1>Disposable Windows test approval</h1>
+    <p>Approve the disposable proof on your owner-controlled HTTPS origin.</p>
+    <p id="status" role="status" aria-live="polite"></p>
+    <section>
+      <h2>Prepare a passkey</h2>
+      <button id="enroll" type="button">Create passkey</button>
+      <label for="enrollment-output">Public enrollment record for the owner</label>
+      <textarea id="enrollment-output" rows="4" readonly spellcheck="false"></textarea>
+      <button id="download-enrollment" type="button" disabled>Save enrollment JSON</button>
+    </section>
+    <section>
+      <h2>Approve a request</h2>
+      <label for="request">Exact request JSON file</label>
+      <input type="file" id="request" accept=".json,application/json">
+      <label for="enrollment">Public enrollment JSON file</label>
+      <input type="file" id="enrollment" accept=".json,application/json">
+      <button id="inspect" type="button">Show request details</button>
+      <pre id="preview"></pre>
+      <button id="sign" type="button" disabled>Sign displayed request</button>
+      <label for="assertion-output">Signed assertion to relay</label>
+      <textarea id="assertion-output" rows="5" readonly spellcheck="false"></textarea>
+    </section>
+  </main>
+</body>
+</html>
